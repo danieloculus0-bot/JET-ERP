@@ -13,7 +13,6 @@ The name **JERP** is the user-facing product identity; **JET-ERP** is the reposi
 
 ## Native Excel-compatible editing / JetPack workstations
 
-**[Published Axiom × BEAN enterprise vision](https://danieloculus0-bot.github.io/BEAN/axiom.html)** ·
 **[JetPack office deployment design and preflight](docs/JETPACK_NATIVE_OFFICE_DEPLOYMENT.md)**
 
 JERP should keep the computing load low. Prefer an **existing native
